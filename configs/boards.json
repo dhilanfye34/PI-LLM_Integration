@@ -1,0 +1,5 @@
+{
+  "boards": {},
+  "latency_target_ms": 120000,
+  "notes": "Register boards using: python -m controller.cli register <name> <host> <user> <board_type>"
+}
